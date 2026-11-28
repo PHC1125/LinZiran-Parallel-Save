@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=bd351397-d8c6-4bad-96e9-04eb214e35eb
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="What if your body had a parallel save? Explore human digital twins through playful activities, models and evidence.">
+<title>Parallel Save · Discover Your Digital Self</title>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="home-video.css">
+<link rel="stylesheet" href="page-transition.css"><link rel="stylesheet" href="english.css"><script src="page-transition.js"></script></head>
+<body>
+<div class="home-shell">
+<header class="home-header">
+<a class='home-brand' href='index.html'><span class="brand-box">PⅡ</span>Parallel Save<small>ANOTHER TIMELINE</small></a>
+<div class="header-actions"><a class='reading-link' href='explain.html'>About digital twins ↗</a><button class="menu-button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="home-menu"><span></span><span></span></button></div>
+</header>
+<main class="home-main">
+<section class="hero" id="top" aria-labelledby="home-title">
+<div class="orbit" aria-hidden="true"></div>
+<div class="home-kicker hero-kicker">HUMAN → DATA → POSSIBILITIES</div>
+<h1 id="home-title"><span class="title-left">What if<br>your body</span><span class="title-right">had a<br><em>parallel save</em>?</span></h1>
+<div class="human-stage" id="human-stage" data-ready="false" data-revealing="false" role="img" aria-label="A fictional cartoon character briefly reveals synthetic code across the head, shoulders, chest and waist. The demonstration repeats after three seconds of inactivity. Move the pointer or swipe to take control.">
+<div class="code-backdrop" id="code-backdrop" aria-hidden="true"></div>
+<div class="human-figure" id="human-figure"><img id="human-image" src="assets/human-portrait-v1.png" alt="A fictional young cartoon character in an orange T-shirt" width="1024" height="1536"><canvas id="digital-reveal" aria-hidden="true"></canvas></div>
+</div>
+<div class="hero-note"><p>From the real you<br>to a digital version of you.</p><span>Explore human digital twins</span></div>
+<div class="reveal-controls"><span class="hint-dot" aria-hidden="true"></span><span id="reveal-hint">Move across the body to reveal its digital self</span><small id="intro-caption" aria-hidden="true"></small></div>
+<a class="scroll-cue" href="index.html#explore"><span>Scroll to open another timeline</span><span class="scroll-arrow" aria-hidden="true">↓</span></a>
+<p class="home-error" id="asset-error" hidden>The character image could not load. You can still explore through the links below or the menu.</p>
+<div class="hero-footnote"><span>Character and code are visual metaphors. The symbols are synthetic, not body-scan data.</span><span>MEDD 8860 / AI-ASSISTED STUDY</span></div>
+</section>
+<section class="explore-section" id="explore" aria-labelledby="explore-title">
+<div class="explore-heading"><div><div class="home-kicker">ENTER ANOTHER TIMELINE</div><h2 id="explore-title">Meet your digital self.<br>Question its evidence.</h2></div><p>How do personal data connect to a digital twin?<br>Try the activities, then explore the science.</p></div>
+<button class="intro-watch" id="watch-intro" type="button" aria-haspopup="dialog" aria-controls="intro-video-dialog" hidden><span class="intro-watch-icon" aria-hidden="true">▶</span><span><strong>Watch the 56-second introduction</strong><small>A person, a model, and the questions between them · English subtitles</small></span></button>
+<a class="intro-watch" id="intro-video-fallback" href="assets/digital-twin-introduction-v5.mp4">Watch the 56-second introduction ↗</a>
+<nav class="explore-list" aria-label="Choose what to explore">
+<a class='explore-row' href='experience.html'><span class="entry-number">01 / PLAY</span><div><h3>Start the three-part experience</h3><p>Build a profile, compare possible paths, and test a model with new observations.</p></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
+<a class='explore-row' href='explain.html'><span class="entry-number">02 / READ</span><div><h3>Explore the potential and limits</h3><p>What could a digital twin help us understand? What evidence would its predictions need?</p></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
+</nav>
+<footer class="explore-footer"><span>PARALLEL SAVE / ANOTHER TIMELINE</span><a href='explain.html#references'>Sources ↗</a><a href="index.html#top">Back to top ↑</a></footer>
+</section>
+</main>
+<section class="menu-panel" id="home-menu" aria-label="Site navigation" hidden><div class="menu-caption"><div class="home-kicker">ANOTHER TIMELINE</div><h2>Meet your digital self.<br>Question its evidence.</h2><p>Play through the three chapters, read the science, or check the sources.</p></div><nav class="menu-nav"><a href='experience.html'><span>01</span><strong>Interactive experience ↗</strong></a><a href='explain.html'><span>02</span><strong>The science ↗</strong></a><a href='explain.html#references'><span>03</span><strong>Sources ↗</strong></a></nav></section>
+</div>
+<script src="reveal.js"></script>
+<dialog class="intro-dialog" id="intro-video-dialog" aria-labelledby="intro-video-title" aria-describedby="intro-video-description">
+<div class="intro-dialog-header"><div><h2 id="intro-video-title">Your Digital Twin: More Than a Copy</h2><p id="intro-video-description">A 56-second introduction to human digital twins: their purpose, possibilities, and limits.</p></div><button class="intro-close" type="button" aria-label="Close introduction" autofocus>×</button></div>
+<video id="intro-video" controls playsinline preload="none" poster="assets/digital-twin-introduction-v5-poster.jpg" aria-label="Your Digital Twin: More Than a Copy. English narration and subtitles."><source src="assets/digital-twin-introduction-v5.mp4" type="video/mp4"><p>Your browser cannot play this video. <a href="assets/digital-twin-introduction-v5.mp4">Open the video</a> or read the transcript below.</p></video>
+<div class="intro-video-footer"><span>English narration and subtitles · Fictional characters and illustrative scenarios</span><a data-intro-next href='experience.html'>Continue to the interactive lab ↗</a></div>
+<details class="intro-transcript"><summary>Read the transcript</summary>
+<p>What if a digital version of you could help explore a health question?</p>
+<p>A human digital twin is a computer model linked to observations about a person, built for a specific purpose.</p>
+<p>Measurements can inform the model. New observations can help update it. But a model cannot capture everything about you.</p>
+<p>It can compare possibilities, such as different treatment options. Its results depend on the question, the evidence, and its assumptions.</p>
+<p>And numbers do not tell the whole story. “Pain kept waking me up.” Pain and lived experience also matter, even when they are difficult to measure.</p>
+<p>A digital twin supports human judgement. It does not replace you or your clinician. Now, build a profile, explore possibilities, and question the evidence.</p>
+</details></dialog>
+<script src="home-video.js"></script>
+</body></html>

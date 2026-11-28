@@ -1,0 +1,12 @@
+/* One shared curtain keeps navigation continuous across the three pages. */
+html::before,html::after{position:fixed;visibility:hidden;pointer-events:none;z-index:10000;transform:translateY(100vh);will-change:transform;transition:transform 280ms cubic-bezier(.65,0,.35,1)}
+html::before{content:'';inset:0;background:radial-gradient(circle at 50% 50%,transparent 0 83px,#b9d5b226 84px 85px,transparent 86px 114px,#b9d5b217 115px 116px,transparent 117px),#173f3a}
+html::after{content:attr(data-route-label);left:0;right:0;top:calc(50% - 18px);text-align:center;color:#eef2df;font:500 16px/1.7 'Noto Sans SC',system-ui,sans-serif;letter-spacing:2px;padding:0 20px 22px;background:linear-gradient(#c7dda8,#c7dda8) center bottom/46px 1px no-repeat;z-index:10001}
+html.route-leaving::before,html.route-leaving::after,html.route-arriving::before,html.route-arriving::after{visibility:visible;transform:translateY(0)}
+html.route-arriving::before,html.route-arriving::after{transition:none}
+html.route-arriving.route-uncovering::before,html.route-arriving.route-uncovering::after{transform:translateY(-100vh);transition:transform 380ms cubic-bezier(.65,0,.35,1)}
+html.route-leaving body{opacity:.65;transition:opacity 220ms ease;pointer-events:none}
+html.route-arriving body{opacity:.6}
+html.route-arriving.route-uncovering body{opacity:1;transition:opacity 380ms ease}
+.route-transition-announcer{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(prefers-reduced-motion:reduce){html::before,html::after{display:none!important}html.route-leaving body,html.route-arriving body{opacity:1;transition:none}}
